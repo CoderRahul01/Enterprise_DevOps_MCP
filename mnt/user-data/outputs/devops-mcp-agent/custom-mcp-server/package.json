@@ -1,0 +1,23 @@
+{
+  "name": "internal-devops-mcp-server",
+  "version": "1.0.0",
+  "description": "Custom MCP server that wraps your internal DevOps APIs — deploy pipelines, check service health, query internal dashboards",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --import tsx/esm --test src/index.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

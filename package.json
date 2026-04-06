@@ -1,0 +1,24 @@
+{
+  "name": "devops-agent-mcp",
+  "version": "1.0.0",
+  "description": "Enterprise DevOps Agent MCP Template for E2B — pre-bundles GitHub, CircleCI, Grafana, Kubernetes, Slack",
+  "type": "module",
+  "scripts": {
+    "build:dev": "tsx scripts/build.dev.ts",
+    "build:prod": "tsx scripts/build.prod.ts",
+    "demo": "tsx scripts/demo.ts",
+    "mcp-server:dev": "cd custom-mcp-server && npm run dev",
+    "mcp-server:build": "cd custom-mcp-server && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "e2b": "^2.3.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
