@@ -3,3 +3,6 @@ dist/
 .env
 *.js.map
 mnt/
+response.json
+test-live-url.ts
+test-sandbox.ts
